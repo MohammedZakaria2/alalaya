@@ -13,6 +13,7 @@ import { useState } from 'react';
 const text = {
   greeting: 'I’m Mohammed ALALAYA',
   job: 'Full-stack / Mobile Developer',
+  slogan: 'your best developer',
   me: 'Full-Stack Web Developer who is passionate to be successful leader in this field. Well-versed in front-end development and backend development looking forward to mastering mobile application development.',
   btn: 'HIRE ME',
 };
@@ -41,6 +42,9 @@ const Hero = () => {
               size={2.8}
             >
               {text.job}
+            </Headings.H1>
+            <Headings.H1 weight={900} size={2}>
+              {text.slogan}
             </Headings.H1>
             <T m={'2rem 0'} size={0.95}>
               {text.me}
